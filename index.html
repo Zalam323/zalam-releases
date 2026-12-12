@@ -77,6 +77,18 @@ details p{color:var(--muted);margin-top:8px}
 footer{border-top:1px solid var(--line);padding:34px 0 50px;font-size:13.5px;color:var(--muted)}
 footer p{margin-bottom:8px}
 @media(max-width:760px){nav a.l{display:none}.app{grid-template-columns:1fr;height:380px}.rail,.list{display:none}table{font-size:13.5px}th,td{padding:10px}}
+.dock{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:20;display:flex;align-items:center;gap:4px;background:rgba(255,255,255,.95);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:99px;padding:8px 10px;box-shadow:0 14px 40px rgba(30,15,80,.2);white-space:nowrap;max-width:calc(100vw - 16px)}
+.dock svg{width:19px;height:19px;flex:none}
+.dock a.d{display:flex;align-items:center;gap:8px;padding:9px 14px;border-radius:99px;color:#2b2547;text-decoration:none;font-weight:700;font-size:14.5px}
+.dock a.d:hover,.dock a.d.on{background:#ede8fd;color:var(--v)}
+.dock a.go,.dock a.go:hover{background:linear-gradient(100deg,var(--v2),var(--v));color:#fff;box-shadow:0 6px 18px rgba(91,47,214,.35)}
+.dock i{width:1px;height:30px;background:var(--line);margin:0 4px}
+.dock button{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.dock button:hover{background:#ede8fd;color:var(--v)}
+section{scroll-margin-top:62px}
+footer{padding-bottom:110px!important}
+@media(max-width:920px){.dock a.d span{display:none}.dock a.d{padding:10px}}
+@media(max-width:460px){.dock i,.dock button{display:none}}
 </style>
 </head>
 <body>
@@ -122,6 +134,16 @@ footer p{margin-bottom:8px}
   </div>
 </div></header>
 
+<section id="goi"><div class="wrap">
+  <h2>Nghe &amp; gọi ngay trên máy tính</h2>
+  <p class="sub">Không cần cầm điện thoại lên giữa lúc đang làm việc.</p>
+  <div class="grid">
+    <div class="card"><div class="ico">📞</div><h3>Gọi thoại và video 1:1</h3><p>Gọi và nhận cuộc gọi với bạn bè ngay trong Zalam.</p></div>
+    <div class="card"><div class="ico">👥</div><h3>Họp nhóm</h3><p>Gọi nhiều người cùng lúc trong nhóm.</p></div>
+    <div class="card"><div class="ico">🖥</div><h3>Chia sẻ màn hình</h3><p>Cho mọi người thấy đúng thứ bạn đang nói tới.</p></div>
+  </div>
+</div></section>
+
 <section id="tinhnang"><div class="wrap">
   <h2>Đủ việc hằng ngày, không cồng kềnh</h2>
   <p class="sub">Những gì bạn vẫn làm trên Zalo, trong một ứng dụng gọn hơn.</p>
@@ -130,8 +152,6 @@ footer p{margin-bottom:8px}
     <div class="card"><div class="ico">💬</div><h3>Nhắn tin trọn vẹn</h3><p>Ảnh, video, tệp lớn, sticker, emoji, định dạng chữ, bình chọn nhóm, nhắc hẹn.</p></div>
     <div class="card"><div class="ico">📁</div><h3>Gửi cả thư mục</h3><p>Kéo thả thư mục vào khung chat, bên nhận dùng Zalo PC thấy đúng dạng Folder.</p></div>
     <div class="card"><div class="ico">📝</div><h3>Nháp riêng từng người</h3><p>Đang soạn dở mà chuyển sang người khác vẫn không sợ gửi nhầm.</p></div>
-    <div class="card"><div class="ico">📞</div><h3>Gọi thoại và video</h3><p>Gọi 1:1, họp nhóm và chia sẻ màn hình.</p></div>
-    <div class="card"><div class="ico">🔄</div><h3>Tự cập nhật</h3><p>Báo khi có bản mới. Gói tải về được kiểm tra an toàn trước khi cài.</p></div>
   </div>
 </div></section>
 
@@ -143,6 +163,17 @@ footer p{margin-bottom:8px}
     <div class="card"><div class="ico">🗂</div><h3>Giữ tin đã thu hồi</h3><p>Tin Zalam đã nhận được trước khi bị thu hồi vẫn xem lại được trên máy bạn.</p></div>
     <div class="card"><div class="ico">🔒</div><h3>Ẩn hội thoại bằng PIN</h3><p>Khoá trò chuyện riêng bằng mã 4 số.</p></div>
     <div class="card"><div class="ico">🛡</div><h3>Dữ liệu được bảo vệ</h3><p>Lịch sử nằm trên máy bạn và được mã hoá.</p></div>
+  </div>
+</div></section>
+
+<section id="tienich"><div class="wrap">
+  <h2>Tiện ích đi kèm</h2>
+  <p class="sub">Những thứ nhỏ giúp dùng hằng ngày dễ chịu hơn.</p>
+  <div class="grid">
+    <div class="card"><div class="ico">🔄</div><h3>Tự cập nhật</h3><p>Báo khi có bản mới. Gói tải về được kiểm tra an toàn trước khi cài.</p></div>
+    <div class="card"><div class="ico">🧹</div><h3>Quản lý dung lượng</h3><p>Xem tệp và ảnh đang chiếm bao nhiêu chỗ, dọn bớt khi cần.</p></div>
+    <div class="card"><div class="ico">🧑‍🤝‍🧑</div><h3>Dọn danh bạ</h3><p>Lọc bạn bè ít trò chuyện hoặc theo nhãn.</p></div>
+    <div class="card"><div class="ico">🎨</div><h3>Giao diện và khởi động</h3><p>Sáng, tối, tím; tự mở cùng Windows nếu bạn muốn.</p></div>
   </div>
 </div></section>
 
@@ -188,5 +219,28 @@ footer p{margin-bottom:8px}
   <p>Không dùng Zalam để gửi tin hàng loạt hay spam. <a href="https://github.com/Zalam323/zalam-releases/releases">Mã nguồn và giấy phép GPL-3.0</a></p>
   <p>© <a href="https://tuonglamphotos.com/">Tuong Lam Photos</a> · Góp ý: <a href="mailto:trantuonglam@gmail.com?subject=Góp%20ý%20Zalam">trantuonglam@gmail.com</a></p>
 </div></footer>
+<div class="dock" aria-label="Điều hướng nhanh">
+  <a class="d" href="#top" aria-label="Tổng quan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span>Tổng quan</span></a>
+  <a class="d" href="#goi" aria-label="Nghe &amp; Gọi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3"/></svg><span>Nghe &amp; Gọi</span></a>
+  <a class="d" href="#tinhnang" aria-label="Nhắn tin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"/></svg><span>Nhắn tin</span></a>
+  <a class="d" href="#riengtu" aria-label="Riêng tư"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-3 8-10V5l-8-3-8 3v7c0 7 8 10 8 10z"/></svg><span>Riêng tư</span></a>
+  <a class="d" href="#tienich" aria-label="Tiện ích"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Tiện ích</span></a>
+  <a class="d go" href="https://github.com/Zalam323/zalam-releases/releases/latest/download/Zalam-Setup-x64.exe" aria-label="Tải về"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 21h16"/></svg><span>Tải về</span></a>
+  <i></i>
+  <button type="button" data-step="-1" aria-label="Mục trước"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg></button>
+  <button type="button" data-step="1" aria-label="Mục sau"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+</div>
+<script>
+(function(){
+  var ids=['top','goi','tinhnang','riengtu','tienich','sosanh','caidat','ungho'];
+  var els=ids.map(function(i){return document.getElementById(i)});
+  var links=document.querySelectorAll('.dock a.d:not(.go)');
+  function current(){var y=window.scrollY+120,c=0;els.forEach(function(e,i){if(e.offsetTop<=y)c=i});return c}
+  function mark(){var id=ids[current()];links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+id)})}
+  document.querySelectorAll('.dock button').forEach(function(b){b.addEventListener('click',function(){
+    var n=Math.max(0,Math.min(ids.length-1,current()+Number(b.dataset.step)));els[n].scrollIntoView({behavior:'smooth'})})});
+  window.addEventListener('scroll',mark,{passive:true});mark();
+})();
+</script>
 </body>
 </html>
